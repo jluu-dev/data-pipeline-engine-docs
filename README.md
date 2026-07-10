@@ -1,6 +1,6 @@
 # Lottery Data & Analytics Engine
 
-A modular, automated data pipeline engineered to track, reconcile, and analyze historical and real-time multi-state lottery metrics. The system decouples data ingestion from analytics and alerts, preventing downstream bottlenecks and maintains high operational reliability.
+This repository documents the architecture for an asynchronous, event-driven data pipeline designed to ingest, validate, and reconcile high-frequency, fragmented public data streams. The project serves as a technical testbed for implementing idempotent data processing, decoupled orchestration, and enterprise-grade integrity controls.
 
 ## 🛠️ System Architecture
 
